@@ -13,7 +13,7 @@ import {
   IconButton,
   Grid
 } from '@mui/material';
-import BackgroundBible from '../assets/image5.png';
+import BackgroundBible from '../assets/image4.jpg';
 import { Visibility, VisibilityOff, Login as LoginIcon, LockOutlined as LockIcon } from '@mui/icons-material';
 
 const Login = () => {
@@ -55,7 +55,7 @@ const Login = () => {
     <Box
       sx={{
         minHeight: '100vh',
-        background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+        background: 'linear-gradient(135deg, #3e62c4 0%, #f87016 100%)',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -64,25 +64,6 @@ const Login = () => {
     >
       <Container maxWidth="lg">
         <Grid container spacing={2} sx={{ minHeight: { md: 640 }, alignItems: 'stretch' }}>
-          <Grid item xs={12} md={7}>
-            <Box
-              sx={{
-                height: '100%',
-                minHeight: { xs: 240, md: 640 },
-                borderRadius: { xs: 2, md: 2 },
-                bgcolor: 'grey.200',
-                backgroundImage: {
-                  xs: `linear-gradient(
-                    rgba(0,0,0,0.35),
-                    rgba(0,0,0,0.35)
-                  ), url(${BackgroundBible})`
-                },
-                backgroundPosition: 'center',
-                backgroundRepeat: 'no-repeat',
-                backgroundSize: 'cover'
-              }}
-            />
-          </Grid>
           <Grid item xs={12} md={5}>
             <Paper
               elevation={6}
@@ -113,7 +94,7 @@ const Login = () => {
                   <LockIcon />
                 </Box>
                 <Typography variant="h6" component="h6" gutterBottom sx={{ fontWeight: 500, letterSpacing: 1 }}>
-                  ACCOUNT RECEIVABLE MONITORING
+                  TRI DIAMOND - RECEIVABLE MONITORING
                 </Typography>
                 <Typography variant="body1" color="text.secondary">
                   Sign in to continue
@@ -181,6 +162,26 @@ const Login = () => {
               </Typography>
             </Paper>
           </Grid>
+          <Grid item xs={12} md={7}>
+            <Box
+              sx={{
+                height: '100%',
+                minHeight: { xs: 240, md: 640 },
+                borderRadius: { xs: 2, md: 2 },
+                bgcolor: '#dce8f2',
+                backgroundImage: {
+                  xs: `linear-gradient(
+                    rgba(0,0,0,0.35),
+                    rgba(0,0,0,0.35)
+                  ), url(${BackgroundBible})`
+                },
+                backgroundPosition: 'center',
+                backgroundRepeat: 'no-repeat',
+                backgroundSize: 'cover'
+              }}
+            />
+          </Grid>
+          
         </Grid>
       </Container>
     </Box>

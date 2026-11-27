@@ -128,7 +128,7 @@ const TermManagement = () => {
   ];
 
   return (
-    <Box sx={{ minHeight: '100vh', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', py: 4 }}>
+    <Box sx={{ minHeight: '100vh', background: 'linear-gradient(135deg, #3e62c4 0%, #f87016 100%)', py: 4 }}>
       <Container maxWidth="lg">
         <Button startIcon={<ArrowBack />} onClick={() => navigate('/dashboard')} variant="contained" color="secondary" size="small" sx={{ mb: 2, fontWeight: 700, letterSpacing: 0.5, borderRadius: 2, boxShadow: 2, textTransform: 'uppercase' }}>Back to Dashboard</Button>
         <Paper sx={{ p: 3 }}>

@@ -685,7 +685,7 @@ const Dashboard = () => {
   ];
 
   return (
-    <Box sx={{ minHeight: '100vh', background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', py: 4 }}>
+    <Box sx={{ minHeight: '100vh', background: 'linear-gradient(135deg, #3e62c4 0%, #f87016 100%)', py: 4 }}>
       <Container maxWidth="xl">
         <Paper sx={{ p: 4 }}>
           <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 4 }}>
@@ -693,7 +693,7 @@ const Dashboard = () => {
               <ReceiptIcon color="success" sx={{ fontSize: 40 }} />
               <Box>
                 <Typography variant="h4" component="h1">
-                  Account Receivable Monitoring
+                  Tri Diamond Limited - Receivable Monitoring
                 </Typography>
                 <Typography variant="body2" color="text.secondary">
                   Welcome back, {user?.firstName} {user?.lastName}
