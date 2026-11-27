@@ -1,7 +1,7 @@
 {
-  "name": "account-receivable-client",
+  "name": "tri-diamond-receivable-monitoring-client",
   "version": "1.0.0",
-  "description": "Account Receivable Monitoring - Frontend Client",
+  "description": "Account Receivable Monitoring - Tri Diamond",
   "type": "module",
   "scripts": {
     "dev": "vite --host",
